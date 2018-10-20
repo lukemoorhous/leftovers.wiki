@@ -2,12 +2,9 @@ PlanterAPI
 
 * addRecord(String field)
 * addRecord(String field, String crop, double water, double height)
-* getWater(String field) : double
-* setWater(String field, double water)
-* getHeight(String field) : double
-* setHeight(String field, double height)
-* getCrop(String field) : String
-* setCrop(String field, String crop)
+getMostRecentRecord(String field) : FieldRecord
+getField(String field) : Field
+getAllFields() : Collection<Field>
 
 
 
