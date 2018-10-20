@@ -12,7 +12,7 @@ PlanterAPI
 Field
 
 * String fieldName
-* List<FieldRecord> records
+* List&lt;FieldRecord&gt; records
 
 
 FieldRecord
