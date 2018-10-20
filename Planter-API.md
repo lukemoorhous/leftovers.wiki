@@ -1,5 +1,7 @@
 PlanterAPI
 
+* addRecord(String field)
+* addRecord(String field, String crop, double water, double height)
 * getWater(String field) : double
 * setWater(String field, double water)
 * getHeight(String field) : double
