@@ -4,7 +4,7 @@ PlanterAPI
 * addRecord(String field, String crop, double water, double height)
 * getMostRecentRecord(String field) : FieldRecord
 * getField(String field) : Field
-* getAllFields() : Collection<Field>
+* getAllFields() : Collection&lt;Field&gt;
 
 
 
